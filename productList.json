@@ -1,0 +1,23 @@
+[
+  {
+    "barcode": "002",
+    "name": "Paracetamol",
+    "unit": "tblt",
+    "price": "9000",
+    "stock": 0
+  },
+  {
+    "barcode": "9781234567897",
+    "name": "Panadol",
+    "unit": "lmbr",
+    "price": "5000",
+    "stock": 5
+  },
+  {
+    "barcode": "asasa",
+    "name": "Paramex",
+    "unit": "btl",
+    "price": "12000",
+    "stock": 0
+  }
+]
